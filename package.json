@@ -1,0 +1,9 @@
+{
+  "name": "typeorm-import-issue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "typeorm": "^0.3.27"
+  }
+}
